@@ -1,42 +1,54 @@
+import { FaFacebook, FaTwitter, FaInstagram, FaLinkedin } from "react-icons/fa";
+
 export default function Footer() {
   return (
-    <footer className="bg-blue-700 text-white py-12 mt-16">
-      <div className="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
-        {/* About */}
+    <footer className="bg-gray-100 p-8">
+      <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        {/* About Section */}
         <div>
-          <h3 className="font-bold text-lg mb-4">About SIRT</h3>
-          <p className="text-gray-200">
-            Silkroad Institute of Research and Training is committed to empowering researchers with modern technology and excellence.
+          <h3 className="font-bold text-lg mb-4">About</h3>
+          <p className="text-gray-700">
+            We are dedicated to providing quality education and research opportunities 
+            that empower students and professionals to excel in their fields.
           </p>
         </div>
 
-        {/* Quick Links */}
+        {/* Social Media Section */}
         <div>
-          <h3 className="font-bold text-lg mb-4">Quick Links</h3>
-          <ul className="space-y-2">
-            <li><a href="/" className="hover:underline">Home</a></li>
-            <li><a href="/about" className="hover:underline">About Us</a></li>
-            <li><a href="/courses" className="hover:underline">Courses</a></li>
-            <li><a href="/research" className="hover:underline">Research Journal</a></li>
-            <li><a href="/contact" className="hover:underline">Contact</a></li>
-          </ul>
+          <h3 className="font-bold text-lg mb-4">Follow Us</h3>
+          <div className="flex space-x-6">
+            <a href="https://www.facebook.com/profile.php?id=61553610729908" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:text-blue-800">
+              <FaFacebook className="text-3xl" />
+            </a>
+            <a href="https://x.com/silkroad_Inst" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-600">
+              <FaTwitter className="text-3xl" />
+            </a>
+            <a href="https://www.instagram.com/sirt.nepal/" target="_blank" rel="noopener noreferrer" className="text-pink-500 hover:text-pink-700">
+              <FaInstagram className="text-3xl" />
+            </a>
+            <a href="https://www.linkedin.com/in/silkroad-research-b0a09a39a/" target="_blank" rel="noopener noreferrer" className="text-blue-700 hover:text-blue-900">
+              <FaLinkedin className="text-3xl" />
+            </a>
+          </div>
         </div>
 
-        {/* Contact Info */}
+        {/* Contact Section */}
         <div>
-          <h3 className="font-bold text-lg mb-4">Contact Us</h3>
-          <p>Email: info@sirt.edu.np</p>
-
-          <p>Address: Kathmandu, Nepal</p>
+          <h3 className="font-bold text-lg mb-4">Contact</h3>
+          <ul className="space-y-2 text-gray-700">
+            <li>Email: <a href="mailto:info@example.com" className="hover:underline">sirt.nepal@gmail.com</a></li>
+            <li>Phone: <a href="tel:+1234567890" className="hover:underline">9855030302</a></li>
+            <li>Maharajgunj, Kathmandu, Nepal</li>
+          </ul>
         </div>
       </div>
 
       {/* Bottom */}
-      <div className="text-center text-gray-300 mt-8">
+      <div className="text-center text-gray-500 mt-8">
         &copy; {new Date().getFullYear()} SIRT. All rights reserved.
       </div>
     </footer>
   );
 }
-
 
